@@ -313,3 +313,16 @@ html body .di-global-count {
 }
 html body .di-card-actions .di-card-action { padding: 0 5px; gap: 4px; }
 html body .di-card-actions .di-card-action svg { width: 14px; height: 14px; flex-basis: 14px; }
+
+/* Keep the required marker attached to each campaign field label. */
+html body #dotis-campaign-form .required-label {
+  display:block!important; color:var(--ink)!important;
+  font:600 14px/1.45 "DM Sans",system-ui,sans-serif!important;
+  letter-spacing:normal!important; overflow:visible!important;
+}
+html body #dotis-campaign-form .required-star {
+  display:inline-block!important; color:var(--flare)!important;
+  font:700 16px/1 "DM Sans",system-ui,sans-serif!important;
+  white-space:nowrap!important; vertical-align:baseline!important;
+  visibility:visible!important; opacity:1!important;
+}
